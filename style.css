@@ -1,0 +1,312 @@
+/* EduInsight - University Design */
+
+:root {
+    color-scheme: light;
+}
+
+body, .gradio-container {
+    background: #f0f4fa !important;
+    color: #142b49 !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+}
+
+.gradio-container {
+    max-width: 1250px !important;
+    margin: auto !important;
+    padding: 24px !important;
+}
+
+/* University header */
+
+#university-header {
+    background: #142b49 !important;
+    padding: 30px !important;
+    border-radius: 16px !important;
+    margin-bottom: 20px !important;
+}
+
+#university-header h1 {
+    color: white !important;
+    font-size: 36px !important;
+    margin-bottom: 8px !important;
+}
+
+#university-header p {
+    color: #c5d9ed !important;
+}
+
+/* Dashboard cards */
+
+.insight-card {
+    background: white !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 16px !important;
+    padding: 22px !important;
+    box-shadow: 0 4px 15px rgba(20, 43, 73, 0.06);
+}
+
+.metric-card {
+    background: white !important;
+    border-radius: 14px !important;
+    border-top: 4px solid #2563eb !important;
+    padding: 18px !important;
+}
+
+/* Feedback input */
+
+textarea {
+    background: #f8fafc !important;
+    color: #142b49 !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+}
+
+/* Buttons */
+
+#analyze-button {
+    background: #2563eb !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    min-height: 48px !important;
+}
+
+#analyze-button:hover {
+    background: #1d4ed8 !important;
+}
+
+#reset-button {
+    background: #e2e8f0 !important;
+    color: #334155 !important;
+    border-radius: 10px !important;
+}
+
+/* Analysis sections */
+
+#strengths-card {
+    background: #eaf8f1 !important;
+    border-left: 5px solid #059669 !important;
+}
+
+#issues-card {
+    background: #fff4e5 !important;
+    border-left: 5px solid #d97706 !important;
+}
+
+#recommendations-card {
+    background: #edf4ff !important;
+    border-left: 5px solid #2563eb !important;
+}
+
+#summary-card {
+    border-left: 5px solid #7c3aed !important;
+}
+
+/* Footer */
+
+#university-footer {
+    text-align: center !important;
+    color: #64748b !important;
+    padding: 20px !important;
+}
+
+footer {
+    display: none !important;
+}
+
+/* Final design refinements */
+
+#university-header {
+    padding: 24px 30px !important;
+    margin-bottom: 8px !important;
+    background: linear-gradient(
+        120deg, #142b49, #214e80
+    ) !important;
+}
+
+.insight-card {
+    padding: 16px !important;
+    box-shadow: 0 3px 12px rgba(20, 43, 73, 0.05);
+}
+
+.insight-card .insight-card {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+.insight-card .prose {
+    background: transparent !important;
+}
+
+.insight-card h3 {
+    font-size: 19px !important;
+    font-weight: 650 !important;
+    background: transparent !important;
+    margin-bottom: 12px !important;
+}
+
+.metric-card {
+    padding: 18px 22px !important;
+    box-shadow: 0 3px 12px rgba(20, 43, 73, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-3px);
+}
+
+.metric-card h1 {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+}
+
+.metric-card p {
+    font-size: 13px !important;
+}
+
+.tab-nav button {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    padding: 14px 24px !important;
+}
+
+#strengths-card,
+#strengths-card .prose {
+    color: #166534 !important;
+}
+
+#issues-card,
+#issues-card .prose {
+    color: #92400e !important;
+}
+
+#recommendations-card,
+#recommendations-card .prose {
+    color: #1e40af !important;
+}
+
+#analyze-button {
+    transition: background 0.2s ease;
+}
+
+#university-footer {
+    font-size: 13px !important;
+}
+
+/* Fix inconsistent card backgrounds */
+
+.gradio-container {
+    --body-background-fill: #f0f4fa !important;
+    --body-text-color: #142b49 !important;
+    --block-background-fill: #ffffff !important;
+    --background-fill-primary: #ffffff !important;
+    --background-fill-secondary: #f8fafc !important;
+    --block-title-text-color: #142b49 !important;
+    --block-label-text-color: #334155 !important;
+}
+
+.insight-card .prose,
+.insight-card .block,
+.insight-card .form,
+.insight-card .group {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #142b49 !important;
+}
+
+.insight-card h3,
+.insight-card p,
+.insight-card li {
+    background: transparent !important;
+    color: #142b49 !important;
+}
+
+#strengths-card h3,
+#strengths-card li,
+#strengths-card p {
+    color: #166534 !important;
+}
+
+#issues-card h3,
+#issues-card li,
+#issues-card p {
+    color: #92400e !important;
+}
+
+#recommendations-card h3,
+#recommendations-card li,
+#recommendations-card p {
+    color: #1e40af !important;
+}
+
+.insight-card input,
+.insight-card textarea {
+    background: #f8fafc !important;
+    color: #142b49 !important;
+}
+
+/* Clean inner card backgrounds */
+
+.insight-card * {
+    --background-fill-secondary: transparent !important;
+    --block-background-fill: transparent !important;
+}
+
+.insight-card > div {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.insight-card textarea,
+.insight-card input {
+    background: #f8fafc !important;
+}
+
+.insight-card h3 {
+    margin-bottom: 16px !important;
+}
+
+#analyze-button {
+    background: #2563eb !important;
+    color: white !important;
+}
+/* Make the application use the full browser width */
+
+.gradio-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding-left: 3% !important;
+    padding-right: 3% !important;
+}
+
+/* Expand the main application content */
+
+.main {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+/* Make the header stretch across the page */
+
+#university-header {
+    width: 100% !important;
+    box-sizing: border-box;
+}
+/* Remove bullet circles from Markdown lists */
+.prose ul {
+    list-style-type: none !important;
+    padding-left: 20px !important;
+}
+
+.prose li {
+    list-style-type: none !important;
+}
+
+.prose li::marker {
+    content: "" !important;
+}
